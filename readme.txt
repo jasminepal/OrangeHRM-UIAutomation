@@ -38,7 +38,7 @@ OrangeHRM_Automation/
 2. **Create and activate a virtual environment (recommended)**
    ```
    python -m venv venv
-   .\venv\Scripts\activate
+   .\venv\Scripts\activate  --> For Windows. For MaC(source venv/bin/activate)
    ```
 3. **Install dependencies**
    ```
